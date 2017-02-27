@@ -5,6 +5,14 @@
   Luther Standing Bear
 + For Indigenous Minds Only: A Decolonization Handbook
   [Waziyatawin Angela Wilson](https://en.wikipedia.org/wiki/Waziyatawin)
++ Teton Dakota Kinship System
+  Royal B. Hassrick
+  http://onlinelibrary.wiley.com/doi/10.1525/aa.1944.46.3.02a00050/pdf
+
+## History
+
++ Mni Wakan Oyate - [Spirit Lake Nation](https://en.wikipedia.org/wiki/Spirit_Lake_Tribe)
+  Diedrich
 
 ## Lakota/Dakota Language Books
 
@@ -14,4 +22,8 @@
 + The Dakota Prosoner of War Letters
   Clifford Canki & Michael Simon
 + Dakota Texts
-  Ella Deloria
+  [Ella Cara Deloria](https://en.wikipedia.org/wiki/Ella_Cara_Deloria)
+  https://archive.org/details/rosettaproject_dak_vertxt-2
+  https://archive.org/download/rosettaproject_dak_vertxt-2/rosettaproject_dak_vertxt-2.pdf
+
+
