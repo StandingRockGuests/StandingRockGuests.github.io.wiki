@@ -5,9 +5,10 @@
   Luther Standing Bear
 + For Indigenous Minds Only: A Decolonization Handbook
   [Waziyatawin Angela Wilson](https://en.wikipedia.org/wiki/Waziyatawin)
-+ Teton Dakota Kinship System
++ [Teton Dakota Kinship System](documents/aa.1944.46.3.02a00050.pdf)
   Royal B. Hassrick
   http://onlinelibrary.wiley.com/doi/10.1525/aa.1944.46.3.02a00050/pdf
+
 
 ## History
 
