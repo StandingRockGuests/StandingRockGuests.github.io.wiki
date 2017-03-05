@@ -22,7 +22,7 @@
   http://www.nebraskapress.unl.edu/product/Remember-This,671772.aspx
 + The Dakota Prosoner of War Letters
   Clifford Canki & Michael Simon
-+ Dakota Texts
++ [Dakota Texts](documents/rosettaproject_dak_vertxt-2.pdf)
   [Ella Cara Deloria](https://en.wikipedia.org/wiki/Ella_Cara_Deloria)
   https://archive.org/details/rosettaproject_dak_vertxt-2
   https://archive.org/download/rosettaproject_dak_vertxt-2/rosettaproject_dak_vertxt-2.pdf
